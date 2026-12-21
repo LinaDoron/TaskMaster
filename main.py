@@ -27,7 +27,7 @@ async def main():
     scheduler = AsyncIOScheduler(timezone="Europe/Moscow")
 
     # 21:00 Чек привычек
-    scheduler.add_job(daily_habit_check, CronTrigger(hour=19, minute=47), kwargs={"bot": bot})
+    scheduler.add_job(daily_habit_check, CronTrigger(hour=21, minute=00), kwargs={"bot": bot})
     # 08:00 Утренние задачи
     scheduler.add_job(morning_reminders, CronTrigger(hour=8, minute=0), kwargs={"bot": bot})
 
