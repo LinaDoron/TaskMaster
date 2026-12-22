@@ -1,0 +1,18 @@
+# Define the exact Checkbox column names from your Notion Habits database.
+# Each entry must match the column name in Notion (case-insensitive matching is
+# used for LLM output, and the exact `name` below is sent to the Notion API).
+# `hint` is optional and helps the LLM map natural phrases to the right habit.
+
+habits:
+  - name: "Wake up on time"
+    hint: "woke up on schedule, got out of bed without oversleeping"
+  - name: "Workout"
+    hint: "exercise, gym, running, yoga, strength training, cardio"
+  - name: "Reading"
+    hint: "read a book, articles, or technical docs"
+  - name: "Walk (5,000 steps)"
+    hint: "walked outside, hit step goal, took a stroll"
+  - name: "Language practice"
+    hint: "studied a foreign language, flashcards, listening, speaking"
+  - name: "Sleep on time"
+    hint: "went to bed on schedule"
